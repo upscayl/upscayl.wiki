@@ -12,6 +12,11 @@ To find out the GPU ID, follow these steps:
 
 ## Scale Option:
 
-This option is experimental because not all models support x2 and x3. All the default models only support x4. To use x2 and x3, you can get the compatible models from the [Custom Models Repository](https://github.com/upscayl/custom-models).
+When you set the scale to x2 or x3 and try to upscale the images, your results might end up looking like this: 
+![image](https://github.com/upscayl/upscayl/assets/25067102/36e77967-8657-4439-8195-572c7a11ce74)
+
+
+This option is **experimental** because not all models support x2 and x3. 
+All the default models only support x4. To use x2 and x3, you can get the compatible models from the [Custom Models Repository](https://github.com/upscayl/custom-models).
 
 With the `realesr-animevideov3-x2` model, you can use the scale x2. Accordingly, with `realesr-animevideov3-x3`, you can use the scale x3.
