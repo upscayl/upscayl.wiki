@@ -1,6 +1,11 @@
 # Upscayl Compatibility
 
-## OS:
+## Operating System
 - Ubuntu 20.04+   
 - Windows 10+   
 - MacOS 11+   
+
+## GPU
+
+Not working:
+TBU
