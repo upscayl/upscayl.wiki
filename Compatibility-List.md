@@ -8,5 +8,4 @@
 ## GPU
 
 Not working:
-
 - GTX 7xx series
