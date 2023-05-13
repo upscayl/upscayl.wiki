@@ -8,4 +8,4 @@
 ## GPU
 
 Not working:
-TBU
+GTX 7xx series
