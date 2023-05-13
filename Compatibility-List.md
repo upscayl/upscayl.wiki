@@ -9,4 +9,4 @@
 
 Not working:
 
-GTX 7xx series
+- GTX 7xx series
