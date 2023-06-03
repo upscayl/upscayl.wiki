@@ -25,7 +25,7 @@ With the `realesr-animevideov3-x2` model, you can use the scale x2. Accordingly,
 The logs appear in the Settings tab.
 ![image](https://github.com/upscayl/upscayl/assets/25067102/ae8975b9-39d3-43a7-8ab5-435b42a67e6e)
 
-To copy a log, you can press the COPY button and to paste it on GitHub, use the **Code Block** that appears in the tool area.
+To copy a log, you can press the COPY button and to paste it on GitHub, use the **Code Block** that appears in the tool area.   
 ![image](https://github.com/upscayl/upscayl/assets/25067102/5106b28b-ee4e-4ca4-b8f5-90ceb3db9a56)
 
 OR you can also write 3 backticks, then on the next line paste the logs and on the next line 3 backticks again. This is the markdown way of writing a code-block.
