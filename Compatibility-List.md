@@ -9,3 +9,5 @@
 
 Not working:
 - GTX 7xx series
+
+HELP US EXTEND THIS LIST 🙏🏻 
