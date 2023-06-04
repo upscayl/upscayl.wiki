@@ -10,4 +10,4 @@
 Not working:
 - GTX 7xx series
 
-HELP US EXTEND THIS LIST 🙏🏻 
+HELP US EXTEND THIS LIST BY SUBMITTING SUGGESTIONS IN [ISSUES TAB](https://github.com/upscayl/upscayl/issues)🙏🏻 
