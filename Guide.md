@@ -17,8 +17,7 @@ or even `0,1,2`
 ## Scale Option:
 
 When you set the scale to x2 or x3 and try to upscale the images, your results might end up looking like this: 
-![image](https://github.com/upscayl/upscayl/assets/25067102/36e77967-8657-4439-8195-572c7a11ce74)
-
+<img src="https://github.com/upscayl/upscayl/assets/25067102/36e77967-8657-4439-8195-572c7a11ce74" width=500px>
 
 This option is **experimental** because not all models support x2 and x3. 
 All the default models only support x4. To use x2 and x3, you can get the compatible models from the [Custom Models Repository](https://github.com/upscayl/custom-models).
@@ -26,10 +25,10 @@ All the default models only support x4. To use x2 and x3, you can get the compat
 With the `realesr-animevideov3-x2` model, you can use the scale x2. Accordingly, with `realesr-animevideov3-x3`, you can use the scale x3.
 
 ## Logs:
-The logs appear in the Settings tab.
-![image](https://github.com/upscayl/upscayl/assets/25067102/ae8975b9-39d3-43a7-8ab5-435b42a67e6e)
+The logs appear in the Settings tab.   
+<img src="https://github.com/upscayl/upscayl/assets/25067102/ae8975b9-39d3-43a7-8ab5-435b42a67e6e" height=500px>
 
 To copy a log, you can press the COPY button and to paste it on GitHub, use the **Code Block** that appears in the tool area.   
-![image](https://github.com/upscayl/upscayl/assets/25067102/5106b28b-ee4e-4ca4-b8f5-90ceb3db9a56)
+<img src="https://github.com/upscayl/upscayl/assets/25067102/5106b28b-ee4e-4ca4-b8f5-90ceb3db9a56" height=200px>
 
 OR you can also write 3 backticks, then on the next line paste the logs and on the next line 3 backticks again. This is the markdown way of writing a code-block.
