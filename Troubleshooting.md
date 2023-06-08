@@ -1,5 +1,3 @@
-# Troubleshooting
-
 If you run into problems with Upscayl, here are a few ways to fix it:
 
 # General Fixes
