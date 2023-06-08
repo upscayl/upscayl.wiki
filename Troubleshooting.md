@@ -1,4 +1,6 @@
-If you run into problems with Upscayl, here are a few ways to fix it:
+If you run into problems with Upscayl, here are a few ways to fix it.
+
+### HELP US EXTEND THIS LIST BY SUBMITTING SUGGESTIONS IN [ISSUES TAB](https://github.com/upscayl/upscayl/issues)🙏🏻
 
 # General Fixes
 - Reinstall graphics drivers
