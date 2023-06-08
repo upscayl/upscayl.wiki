@@ -1,5 +1,7 @@
 # Upscayl Compatibility
 
+### HELP US EXTEND THIS LIST BY SUBMITTING SUGGESTIONS IN [ISSUES TAB](https://github.com/upscayl/upscayl/issues)🙏🏻
+
 ## Operating System
 - Ubuntu 20.04+   
 - Windows 10+   
@@ -9,5 +11,3 @@
 
 Not working:
 - GTX 7xx series
-
-HELP US EXTEND THIS LIST BY SUBMITTING SUGGESTIONS IN [ISSUES TAB](https://github.com/upscayl/upscayl/issues)🙏🏻 
