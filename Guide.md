@@ -31,4 +31,4 @@ The logs appear in the Settings tab.
 To copy a log, you can press the COPY button and to paste it on GitHub, use the **Code Block** that appears in the tool area.   
 <img src="https://github.com/upscayl/upscayl/assets/25067102/5106b28b-ee4e-4ca4-b8f5-90ceb3db9a56" height=200px>
 
-OR you can also write 3 backticks, then on the next line paste the logs and on the next line 3 backticks again. This is the markdown way of writing a code-block.
+**OR** you can also write 3 backticks, then on the next line paste the logs and on the next line 3 backticks again. This is the markdown way of writing a code-block.
