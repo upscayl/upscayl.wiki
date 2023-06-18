@@ -4,6 +4,7 @@
 - [chaiNNer](https://github.com/chaiNNer-org/chaiNNer) with ONNX, NCNN and Python installed (all the options are inside Chainner settings).
 - https://upscale.wiki/wiki/Model_Database
 - Text Editor
+- A model in PyTorch format. This guide is for converting PyTorch to NCNN (Upscayl's format) only.
 
 ## Steps
 
