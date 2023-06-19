@@ -6,7 +6,6 @@ If you run into problems with Upscayl, here are a few ways to fix it.
 - If you're a Windows user, [set the app on performance mode](https://youtube.com/watch?v=sxvs6qYHJmc)
 - Reinstall graphics drivers (note that this may not be needed if your drivers are already the latest)
 - Reinstall the app
-- If you're a Windows user, [set the app on performance mode](https://youtube.com/watch?v=sxvs6qYHJmc)
 
 # Weird Output
 When you set the scale to x2 or x3 and try to upscale the images, your results might end up looking like this: 
