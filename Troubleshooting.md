@@ -3,7 +3,7 @@ If you run into problems with Upscayl, here are a few ways to fix it.
 ### HELP US EXTEND THIS LIST BY SUBMITTING SUGGESTIONS IN [ISSUES TAB](https://github.com/upscayl/upscayl/issues)🙏🏻
 
 # General Fixes
-- If you're a Windows user, [set the app on performance mode](https://youtube.com/watch?v=sxvs6qYHJmc)
+- If you're a Windows user, [set the app on performance mode](https://youtube.com/watch?v=sxvs6qYHJmc) and make sure you have the right redistributables.
 - Reinstall graphics drivers (note that this may not be needed if your drivers are already the latest)
 - Reinstall the app
 
