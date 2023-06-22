@@ -18,7 +18,7 @@ or even `0,1,2`
     * On Windows, this setting may be overridden by the system if Upscayl has not been set to performance mode under advanced display settings.
     * This screenshot is only an example. Actual ID values may be different for your system.
 
-## Logs:
+## Logs
 The logs appear in the Settings tab.   
 <img src="https://github.com/upscayl/upscayl/assets/25067102/ae8975b9-39d3-43a7-8ab5-435b42a67e6e" height=500px>
 
