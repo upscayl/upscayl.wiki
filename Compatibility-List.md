@@ -11,3 +11,6 @@
 
 Not working:
 - GTX 7xx series
+
+Working integrated GPUs:
+- Intel HD Graphics 620 (according to [@Axe7bravo](https://github.com/upscayl/upscayl/issues/382))
