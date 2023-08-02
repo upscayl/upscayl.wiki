@@ -11,7 +11,7 @@
 
 Not working:
 - GTX 7xx series
-- GT 920M ? [https://github.com/upscayl/upscayl/issues/401#issuecomment-1659604580](comment)
+- GT 920M ? [comment](https://github.com/upscayl/upscayl/issues/401#issuecomment-1659604580)
 
 Working integrated GPUs:
 - Intel HD Graphics 620 (according to [@Axe7bravo](https://github.com/upscayl/upscayl/issues/382))
