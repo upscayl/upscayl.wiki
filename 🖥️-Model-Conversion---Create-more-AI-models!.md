@@ -1,7 +1,7 @@
 This guide explains how you can convert PyTorch models to NCNN models for Upscayl.
 
 ## Requirements
-- [chaiNNer](https://github.com/chaiNNer-org/chaiNNer) with ONNX, NCNN and Python installed (all the options are inside Chainner settings).
+- [chaiNNer](https://github.com/chaiNNer-org/chaiNNer) with ONNX, NCNN and Python installed (all of these can be installed in chaiNNer's dependency manager).
 - https://upscale.wiki/wiki/Model_Database
 - Text Editor
 - A model in PyTorch format. This guide is for converting PyTorch to NCNN (Upscayl's format) only.
