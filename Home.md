@@ -6,4 +6,4 @@ Here we're trying to build documentation around Upscayl for everyone. If you hav
 - [🧩 Compatibility List](https://github.com/upscayl/upscayl/wiki/Compatibility-List)
 - [📖 User Guide](https://github.com/upscayl/upscayl/wiki/Guide)
 - [🔨 Troubleshooting](https://github.com/upscayl/upscayl/wiki/Troubleshooting)
-- [🖥️ Models Conversion Guide](https://github.com/upscayl/upscayl/wiki/%F0%9F%96%A5%EF%B8%8F-Model-Conversion---Create-more-AI-models!)
+- [🖥️ Model Conversion Guide](https://github.com/upscayl/upscayl/wiki/%F0%9F%96%A5%EF%B8%8F-Model-Conversion-%E2%80%90-Create-more-AI-models!)
