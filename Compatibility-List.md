@@ -14,4 +14,5 @@ Not working:
 - GT 920M ? [comment](https://github.com/upscayl/upscayl/issues/401#issuecomment-1659604580)
 
 Working integrated GPUs:
-- Intel HD Graphics 620 (according to [@Axe7bravo](https://github.com/upscayl/upscayl/issues/382))
+- Intel HD Graphics 620 (Credit: [@Axe7bravo](https://github.com/upscayl/upscayl/issues/382))
+- AMD Radeon Vega 8 Mobile (Credit: [@Yaki-0](https://github.com/upscayl/upscayl/issues/448))
