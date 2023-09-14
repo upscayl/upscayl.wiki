@@ -7,3 +7,4 @@ Here we're trying to build documentation around Upscayl for everyone. If you hav
 - [📖 User Guide](https://github.com/upscayl/upscayl/wiki/Guide)
 - [🔨 Troubleshooting](https://github.com/upscayl/upscayl/wiki/Troubleshooting)
 - [🖥️ Model Conversion Guide](https://github.com/upscayl/upscayl/wiki/%F0%9F%96%A5%EF%B8%8F-Model-Conversion-%E2%80%90-Create-more-AI-models!)
+- [🤫 Misc Info](https://github.com/upscayl/upscayl/wiki/Misc)
