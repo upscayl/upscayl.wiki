@@ -11,7 +11,7 @@ To find out the GPU ID, follow these steps:
 3. You can now see all the GPU IDs available to you. As you can see from the image, 1 is Nvidia, 2 is llvmpipe and 0 is AMD Radeon.   
 ![image](https://github.com/upscayl/upscayl/assets/25067102/23aabc8d-9844-4366-b34b-e6eeb93385c7)
     * This screenshot is only an example. Actual ID values may vary.
-4. Now in the 'GPU ID' input box, you can enter:
+4. Now in the 'GPU ID' input box, you can enter:  
 `0`   
 `1`   
 `2`   
