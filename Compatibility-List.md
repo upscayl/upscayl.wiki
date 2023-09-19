@@ -15,4 +15,4 @@ Not working:
 
 Working integrated GPUs:
 - Intel HD Graphics 620 (Credit: [@Axe7bravo](https://github.com/upscayl/upscayl/issues/382))
-- AMD Radeon Vega 8 Mobile (Credit: [@Yaki-0](https://github.com/upscayl/upscayl/issues/448))
+- Most AMD Vega GPUs (Credit: [@Yaki-0](https://github.com/upscayl/upscayl/issues/448) for Vega 8 Mobile, [@CloakTheLurker](https://github.com/upscayl/upscayl/issues/436) for Vega 10)
