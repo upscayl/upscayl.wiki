@@ -4,9 +4,10 @@ If you run into problems with Upscayl, here are a few ways to fix it.
 
 # General Fixes
 - If you're a Windows user, [set the app on performance mode](https://youtube.com/watch?v=sxvs6qYHJmc) and make sure you have the right redistributables.
+- On Windows, try [DirectX repair](http://blog.csdn.net/vbcom/article/details/6962388).
+  - @JZeravik has reported that [disabling switchable graphics](https://nvidia.custhelp.com/app/answers/detail/a_id/5182/~/unable-to-launch-vulkan-apps%2Fgame-on-notebooks-with-amd-radeon-igpus) also solves this.
 - Reinstall graphics drivers (note that this may not be needed if your drivers are already the latest)
 - Reinstall the app
-- Fix DirectX: http://blog.csdn.net/vbcom/article/details/6962388
 
 # Weird Output
 When you set the scale to x2 or x3 and try to upscale the images, your results might end up looking like this: 
