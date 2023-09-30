@@ -13,6 +13,7 @@ This guide explains how you can convert PyTorch models to NCNN models for Upscay
 ## Steps
 
 1. Open chaiNNer and inside its dependency manager (the download button in the top right corner) install PyTorch and NCNN.
+  * ONNX is optional.
 ![Screenshot_from_2023-08-29_16-40-55](https://github.com/upscayl/upscayl/assets/11874211/5c5886bd-8fbe-478b-ab50-547bf269ce4d)
 2. Set the correct GPU under the ONNX tab of the settings if you can.
 ![Screenshot from 2023-06-19 00-01-16](https://github.com/upscayl/upscayl/assets/25067102/3f2392c5-db28-4a03-84cb-d79d6dc1c68c)
