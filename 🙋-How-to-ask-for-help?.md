@@ -1,4 +1,7 @@
 # How to Ask for Help on Upscayl's GitHub
+
+Please do not Email or Telegram Nayam for any bugs or issues that you encounter. You will not receive any replies.
+
 GitHub is a powerful platform that fosters collaboration and open-source development. If you're new to GitHub and need assistance with Upscayl, follow these steps to effectively ask for help:
 
 ### 1. Search for Similar Issues
