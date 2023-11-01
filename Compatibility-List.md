@@ -1,18 +1,21 @@
 # Upscayl Compatibility
 
-### HELP US EXTEND THIS LIST BY SUBMITTING SUGGESTIONS IN [ISSUES TAB](https://github.com/upscayl/upscayl/issues)🙏🏻
+### HELP US EXTEND THIS LIST BY SUBMITTING SUGGESTIONS IN THE [ISSUES TAB](https://github.com/upscayl/upscayl/issues)🙏🏻
 
 ## Operating System
-- Ubuntu 20.04+   
-- Windows 10+   
-- MacOS 11+   
+- Ubuntu 20.04+
+- Windows 10+
+- macOS 12+
+  - In the next release, we will add back macOS 11 support.
 
 ## GPU
 
+Working integrated GPUs:
+- Intel HD Graphics 620 (credit: [@Axe7bravo](https://github.com/upscayl/upscayl/issues/382))
+- Most AMD Vega GPUs (credit: [@Yaki-0](https://github.com/upscayl/upscayl/issues/448) for Vega 8 Mobile, [@CloakTheLurker](https://github.com/upscayl/upscayl/issues/436) for Vega 10)
+
+All dedicated GPUs are assumed to work, except for the following.
+
 Not working:
 - GTX 7xx series
-- GT 920M ? [comment](https://github.com/upscayl/upscayl/issues/401#issuecomment-1659604580)
-
-Working integrated GPUs:
-- Intel HD Graphics 620 (Credit: [@Axe7bravo](https://github.com/upscayl/upscayl/issues/382))
-- Most AMD Vega GPUs (Credit: [@Yaki-0](https://github.com/upscayl/upscayl/issues/448) for Vega 8 Mobile, [@CloakTheLurker](https://github.com/upscayl/upscayl/issues/436) for Vega 10)
+- GT 920M ? (see [comment](https://github.com/upscayl/upscayl/issues/401#issuecomment-1659604580))
