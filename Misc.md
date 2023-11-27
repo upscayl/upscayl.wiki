@@ -1,1 +1,1 @@
-- Using Upscayl on Windows without GPU: https://github.com/upscayl/upscayl/issues/390
+- [Using Upscayl on Windows without GPU](https://github.com/orgs/upscayl/discussions/580)
