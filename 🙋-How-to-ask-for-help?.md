@@ -1,6 +1,10 @@
 # How to Ask for Help on Upscayl's GitHub
 
-**Please do not Email or Telegram us for any bugs or issues that you encounter. You will not receive any replies.**
+> [!NOTE] 
+**If you're having issues with the Mac App Store version of Upscayl, please email [Nayam Amarshe](mailto:nayam.emikx@aleeas.com).**
+
+> [!WARNING]
+**Please do not Email or Telegram us for any bugs or issues that you encounter. You will not receive any replies. We only use GitHub issues for issue tracking.**
 
 GitHub is a powerful platform that fosters collaboration and open-source development. If you're new to GitHub and need assistance with Upscayl, follow these steps to effectively ask for help:
 
