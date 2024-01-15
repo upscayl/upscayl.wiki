@@ -7,6 +7,6 @@ If you run into problems with Upscayl, here are a few ways to fix it. pls Help u
   - Try [DirectX repair](http://blog.csdn.net/vbcom/article/details/6962388).
   - [Disable switchable graphics](https://nvidia.custhelp.com/app/answers/detail/a_id/5182/~/unable-to-launch-vulkan-apps%2Fgame-on-notebooks-with-amd-radeon-igpus) if you can. (thanks @[JZeravik](https://github.com/JZeravik)!)
   - [Enable hardware-accelerated GPU scheduling](https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11) if you can.
-- Reinstall graphics drivers (note that this may not be needed if your drivers are already the latest)
+- Reinstall graphics drivers. If https://github.com/SaschaWillems/VulkanCapsViewer reports Vulkan support, you might not need to do this.
 
 If all of the above fail, [file a bug report](https://github.com/upscayl/upscayl/issues/new?labels=bug&template=bug_report.yml). You may also try reinstalling the app.
