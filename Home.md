@@ -7,6 +7,6 @@ Here we're trying to build documentation around Upscayl for everyone. If you hav
 - [🧩 Compatibility List](https://github.com/upscayl/upscayl/wiki/Compatibility-List)
 - [📖 User Guide](https://github.com/upscayl/upscayl/wiki/Guide)
 - [🔨 Troubleshooting](https://github.com/upscayl/upscayl/wiki/Troubleshooting)
-- [🖥️ Model Conversion Guide](https://github.com/upscayl/upscayl/wiki/🖥%EF%B8%8F-Model-Conversion%E2%80%89–%E2%80%89Get-more-models!)
+- [🖥️ Model Conversion Guide](https://github.com/upscayl/upscayl/wiki/Model-Conversion-Guide)
 - [🤫 Miscellaneous Configuration](https://github.com/upscayl/upscayl/wiki/Misc)
 - [🤯 Using Upscayl on Windows and Linux with only a CPU](https://github.com/upscayl/upscayl/issues/390)
