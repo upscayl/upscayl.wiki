@@ -7,9 +7,11 @@ If you run into problems with Upscayl, here are a few ways to fix it. pls Help u
 
 ## Mac Users
 - Make sure you're using the latest MacOS update.
-- If the app doesn't work, try deleting all its files and folders:
+### If the app doesn't work, try deleting all its files and folders:
+
+<img src="https://github.com/upscayl/upscayl/assets/25067102/22dab1e0-001f-4212-bb77-904fe36c9916" width="500px" />
+
 1. Open Finder → click Go in the menu bar → select Go to Folder from the drop-down menu → in the window that appears, type ~/Library/ and press Enter. 
-![image](https://github.com/upscayl/upscayl/assets/25067102/22dab1e0-001f-4212-bb77-904fe36c9916)
 
 2. Here, in the Library folder, find and remove all files which contain 'Upscayl'. 
 Here's a list of files and folders you can safely delete:
