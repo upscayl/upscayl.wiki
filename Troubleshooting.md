@@ -11,7 +11,7 @@ If you run into problems with Upscayl, here are a few ways to fix it.
 
 <img src="https://github.com/upscayl/upscayl/assets/25067102/22dab1e0-001f-4212-bb77-904fe36c9916" width="500px" />
 
-1. Open Finder → click Go in the menu bar → select Go to Folder from the drop-down menu → in the window that appears, type ~/Library/ and press Enter. 
+1. Open Finder → Click **Go** in the menu bar → Select **Go to Folder** from the drop-down menu → In the window that appears, type **~/Library/** and press Enter. 
 
 2. Here, in the Library folder, find and remove all files which contain 'Upscayl'. 
 Here's a list of files and folders you can safely delete:
