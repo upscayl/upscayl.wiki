@@ -1,4 +1,4 @@
-If you run into problems with Upscayl, here are a few ways to fix it. pls Help us extend this list by submitting suggestions in the [Issues tab](https://github.com/upscayl/upscayl/issues)🙏🏻
+If you run into problems with Upscayl, here are a few ways to fix it.
 
 # General Fixes
 - Uninstall and Reinstall the app.
