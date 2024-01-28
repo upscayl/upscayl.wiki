@@ -4,10 +4,13 @@ If you run into problems with Upscayl, here are a few ways to fix it.
 > You'll need a Vulkan compatible GPU to upscale images. Many CPU and iGPUs do not work but no harm in trying.  
 > Make sure to read [the FAQ](https://github.com/upscayl/upscayl#-faq) first to avoid getting rickrolled.
 
-# General Fixes
+## General Fixes
 - Uninstall and Reinstall the app.
 - Restart your computer.
 - Try setting your [GPU ID](https://github.com/upscayl/upscayl/wiki/Guide#gpu-id) to your discrete GPU.
+
+## Linux Users
+- Reinstall graphics drivers BUT Before doing that, run [VulkanCapsViewer](https://github.com/SaschaWillems/VulkanCapsViewer). If it reports Vulkan support, you might not need to do this.
 
 ## Mac Users
 - Make sure you're using the latest MacOS update.
@@ -28,7 +31,7 @@ Here's a list of files and folders you can safely delete:
 - **~/Library/Preferences/org.upscayl.Upscayl.helper.plist/**
 
 ## Windows Users
-- [Set the app on performance mode](https://youtube.com/watch?v=sxvs6qYHJmc) and make sure you have the right redistributables.
+- [Set the app to performance mode](https://youtube.com/watch?v=sxvs6qYHJmc) and make sure you have the right redistributables.
 - Try [DirectX repair](http://blog.csdn.net/vbcom/article/details/6962388).
 - [Disable switchable graphics](https://nvidia.custhelp.com/app/answers/detail/a_id/5182/~/unable-to-launch-vulkan-apps%2Fgame-on-notebooks-with-amd-radeon-igpus) if you can. (thanks @[JZeravik](https://github.com/JZeravik)!)
 - [Enable hardware-accelerated GPU scheduling](https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11) if you can.
