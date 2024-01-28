@@ -30,4 +30,4 @@ Here's a list of files and folders you can safely delete:
 - [Enable hardware-accelerated GPU scheduling](https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11) if you can.
 - Reinstall graphics drivers BUT Before doing that, run [VulkanCapsViewer](https://github.com/SaschaWillems/VulkanCapsViewer). If it reports Vulkan support, you might not need to do this.
 
-If all of the above fail, [file a bug report](https://github.com/upscayl/upscayl/issues/new?labels=bug&template=bug_report.yml). You may also try reinstalling the app.
+# If all of the above fail, [Please click here to know how you can ask for help](https://github.com/upscayl/upscayl/wiki/%F0%9F%99%8B-How-to-ask-for-help%3F).
