@@ -34,4 +34,5 @@ This guide explains how you can convert PyTorch models to NCNN models for Upscay
 12. Your model should now appear at the bottom of your models list.
 ![Screenshot from 2023-06-18 23-52-03](https://github.com/upscayl/upscayl/assets/25067102/74e0b1cc-2ca1-4f4f-8a2c-9f261009aa2a)
 13. Happy Upscayling 😄
+  * If the model doesn't work, try reverting your edits in step 9.
 ![Screenshot from 2023-06-18 23-53-45](https://github.com/upscayl/upscayl/assets/25067102/29bdc308-711d-4599-b1b6-ed958440f374)
