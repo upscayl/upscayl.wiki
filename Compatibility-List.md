@@ -12,6 +12,7 @@
 
 Working integrated GPUs:
 - Intel HD Graphics 620 (credit: [@Axe7bravo](https://github.com/upscayl/upscayl/issues/382))
+  - 630 (credit: [@pongraczi](https://github.com/pongraczi))
 - Intel Iris Graphics (credit: [@arrhoegs](https://github.com/orgs/upscayl/discussions/571))
 - Most AMD Vega GPUs (credit: [@Yaki-0](https://github.com/upscayl/upscayl/issues/448) for Vega 8 Mobile, [@CloakTheLurker](https://github.com/upscayl/upscayl/issues/436) for Vega 10)
 
