@@ -5,7 +5,8 @@ If you run into problems with Upscayl, here are a few ways to fix it.
 > Make sure to read [the FAQ](https://github.com/upscayl/upscayl#-faq) first to avoid getting rickrolled.
 
 ## General Fixes
-- Uninstall and Reinstall the app.
+- Update the app.
+  - Uninstall and Reinstall the app.
 - Restart your computer.
 - Try setting your [GPU ID](https://github.com/upscayl/upscayl/wiki/Guide#gpu-id) to your discrete GPU.
 
