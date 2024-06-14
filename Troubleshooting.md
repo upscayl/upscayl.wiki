@@ -1,5 +1,16 @@
 If you run into problems with Upscayl, here are a few ways to fix it.
 
+# Table of Contents:
+
+<h2>
+
+- [General Fixes](#general-fixes) (for all platforms)
+- [Linux](#-linux-users)
+- [MacOS](#-mac-users)
+- [Windows](#-windows-users)
+
+</h2>
+
 > [!IMPORTANT]
 > You'll need a Vulkan compatible GPU to upscale images. Many CPU and iGPUs do not work but no harm in trying.  
 > Make sure to read [the FAQ](https://github.com/upscayl/upscayl#-faq) first to avoid getting rickrolled.
