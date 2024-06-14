@@ -52,6 +52,7 @@ Here's a list of files and folders you can safely delete:
 
 ## 🪟 Windows Users
 - [Set the app to performance mode](https://youtube.com/watch?v=sxvs6qYHJmc) and make sure you have the right redistributables.
+- [For Notebooks with AMD graphics](https://nvidia.custhelp.com/app/answers/detail/a_id/5182)
 - Try [DirectX repair](http://blog.csdn.net/vbcom/article/details/6962388).
 - [Disable switchable graphics](https://nvidia.custhelp.com/app/answers/detail/a_id/5182/~/unable-to-launch-vulkan-apps%2Fgame-on-notebooks-with-amd-radeon-igpus) if you can. (thanks @[JZeravik](https://github.com/JZeravik)!)
 - [Enable hardware-accelerated GPU scheduling](https://www.howtogeek.com/756935/how-to-enable-hardware-accelerated-gpu-scheduling-in-windows-11) if you can.
