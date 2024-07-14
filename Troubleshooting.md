@@ -22,6 +22,8 @@ If you run into problems with Upscayl, here are a few ways to fix it.
 - Try setting your [GPU ID](https://github.com/upscayl/upscayl/wiki/Guide#gpu-id) to your discrete GPU.
 
 ## 🐧 Linux Users
+- Make sure graphics drivers are installed, including Vulkan drivers. See https://linuxconfig.org/install-and-test-vulkan-on-linux for details.
+  - The article doesn't include instructions for Intel on Arch Linux for some reason. Install `vulkan-intel` in this situation.
 - Reinstall graphics drivers BUT Before doing that, run [VulkanCapsViewer](https://github.com/SaschaWillems/VulkanCapsViewer). If it reports Vulkan support, you might not need to do this.
 
 ## 🍎 Mac Users
