@@ -12,7 +12,7 @@ To find out the GPU ID, follow these steps:
 ![image](https://github.com/upscayl/upscayl/assets/25067102/23aabc8d-9844-4366-b34b-e6eeb93385c7)
     * This screenshot is only an example. Actual ID values may vary.
 4. Now in the 'GPU ID' input box, you can enter:  
-`0`   
+`0` for the GPU associated with ID 0  
 `1`   
 `2`   
 or even `0,1,2`
