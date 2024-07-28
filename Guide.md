@@ -8,7 +8,7 @@ The GPU ID is used to manually specify a Vulkan enabled GPU to be used for upsca
 To find out the GPU ID, follow these steps:
 1. Open Upscayl and (try to) upscayl an image.
 2. Go to the Settings tab and scroll down till you see the logs area.
-3. You can now see all the GPU IDs available to you. In the case of the image, `[1 NVIDIA` means that the GPU ID of 1 indicates using the Nvidia GPU.
+3. You can now see all the GPU IDs available to you. In the case of the image, `[1 NVIDIA` means that the GPU ID of 1 indicates using the Nvidia GPU.  
 ![image](https://github.com/upscayl/upscayl/assets/25067102/23aabc8d-9844-4366-b34b-e6eeb93385c7)
     * This screenshot is only an example. Actual ID values may vary.
 4. Now in the 'GPU ID' input box, you can enter:  
