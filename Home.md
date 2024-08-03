@@ -8,5 +8,5 @@ Here we're trying to build documentation around Upscayl for everyone. If you hav
 - [📖 User Guide](https://github.com/upscayl/upscayl/wiki/Guide)
 - [🔨 Troubleshooting](https://github.com/upscayl/upscayl/wiki/Troubleshooting)
 - [🖥️ Model Conversion Guide](https://github.com/upscayl/upscayl/wiki/Model-Conversion-Guide)
-- [🤫 Miscellaneous Configuration](https://github.com/upscayl/upscayl/wiki/Misc)
-- [🤯 Using Upscayl on Windows and Linux with only a CPU](https://github.com/upscayl/upscayl/issues/390)
+- [🤯 Using Upscayl on Windows and Linux with only a CPU](https://github.com/orgs/upscayl/discussions/580)
+- [🎬 Upscayling videos with the help of FFMPEG](https://github.com/orgs/upscayl/discussions/542)
