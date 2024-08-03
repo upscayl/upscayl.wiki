@@ -1,1 +1,2 @@
-- [Using Upscayl on Windows without GPU](https://github.com/orgs/upscayl/discussions/580)
+- [🤯 Using Upscayl on Windows and Linux with only a CPU](https://github.com/orgs/upscayl/discussions/580)
+- [🎬 Upscayling videos with the help of FFMPEG](https://github.com/orgs/upscayl/discussions/542)
