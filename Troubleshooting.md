@@ -13,6 +13,7 @@ If you run into problems with Upscayl, here are a few ways to fix it.
 
 > [!IMPORTANT]
 > You'll need a Vulkan compatible GPU to upscale images. Many CPU and iGPUs do not work but no harm in trying. A GPU is usually either from Nvidia, named an "Arc", or named with the letter R followed by a number or X; anything else is probably an incompatible CPU.
+>
 > Make sure to read [the FAQ](https://github.com/upscayl/upscayl#-faq) first to avoid getting rickrolled.
 
 ## General Fixes
