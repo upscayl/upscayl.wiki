@@ -10,6 +10,8 @@
 
 ## GPU
 
+Generally, GPUs that support Vulkan 1.3 should be fine.
+
 Working integrated GPUs:
 - Intel HD Graphics 620 (credit: [@Axe7bravo](https://github.com/upscayl/upscayl/issues/382))
   - 630 (credit: [@pongraczi](https://github.com/pongraczi))
