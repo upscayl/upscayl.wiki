@@ -16,16 +16,19 @@ If you run into problems with Upscayl, here are a few ways to fix it.
 >
 > Make sure to read [the FAQ](https://github.com/upscayl/upscayl#-faq) first to avoid getting rickrolled.
 
-## General Fixes
+## 🔨 General Fixes
 - Update the app.
   - Uninstall and Reinstall the app.
 - Restart your computer.
 - Try setting your [GPU ID](https://github.com/upscayl/upscayl/wiki/Guide#gpu-id) to your discrete GPU.
-### Vulkan error code troubleshooting
+### 🖖 Vulkan error code troubleshooting
 For errors that say "vk\<something> failed -<number>" in the log, consult https://registry.khronos.org/vulkan/specs/latest/man/html/VkResult.html.
 * For VK_ERROR_OUT_OF_HOST_MEMORY (-1), this is probably due to a CPU memory leak we are still investigating.
 * For VK_ERROR_OUT_OF_DEVICE_MEMORY (-2), try giving your GPU less memory in the BIOS, which somehow helped [this lucky guy](https://github.com/orgs/upscayl/discussions/1177). If that fails then give it more memory like a normal person.
 * For VK_ERROR_INCOMPATIBLE_DRIVER (-9), *triple* check your drivers.
+### 🎨 Drastic color changes
+![Upscayl making an image's color much less vibrant](https://github.com/user-attachments/assets/92b233d3-c88f-4ec8-b144-3b1ff5649109)
+Upscayl currently only supports the sRGB color profile. If an image with a different color profile is input, the output may become drastically "washed out". To fix this, convert the input image to the sRGB color profile before upscayling.
 
 ## 🐧 Linux Users
 - Make sure graphics drivers are installed, including Vulkan drivers. See https://linuxconfig.org/install-and-test-vulkan-on-linux for details.
